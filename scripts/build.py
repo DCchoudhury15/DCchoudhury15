@@ -113,7 +113,7 @@ def cover(prs, total, days, streak):
         f"{label.upper()}</text>" for i, (v, label) in enumerate(stats))
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="300" viewBox="0 0 {W} 300" role="img" '
-        f'aria-label="Divyanshu Choudhury, open-source systems engineer. {len(prs)} merged upstream PRs in {orgs} orgs.">'
+        f'aria-label="Divyanshu Choudhury, DevOps and systems engineer. {len(prs)} merged upstream PRs in {orgs} orgs.">'
         '<defs><clipPath id="sleeve"><rect x="20" y="20" width="260" height="260" rx="4"/></clipPath></defs>'
         f'<rect width="{W}" height="300" rx="12" fill="#14110f"/>'
         f'<circle cx="318" cy="150" r="125" fill="#0b0b0b"/>'
@@ -126,7 +126,7 @@ def cover(prs, total, days, streak):
         '<rect x="20" y="20" width="260" height="260" rx="4" fill="#1b1530"/>'
         f'<g clip-path="url(#sleeve)">{tiles}<rect x="20" y="246" width="260" height="34" fill="#0d0a14" opacity=".8"/></g>'
         f'<text x="36" y="267" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="#fff" opacity=".8">361 DAYS OF CONTRIBUTIONS</text>'
-        f'<text x="472" y="76" font-family="{MONO}" font-size="11" letter-spacing="2" fill="#f0a35e">OPEN-SOURCE SYSTEMS ENGINEER</text>'
+        f'<text x="472" y="76" font-family="{MONO}" font-size="11" letter-spacing="2" fill="#f0a35e">DEVOPS AND SYSTEMS ENGINEER</text>'
         f'<text x="472" y="114" font-family="{SANS}" font-size="30" font-weight="700" fill="#f5efe6">Divyanshu Choudhury</text>'
         f'<text x="472" y="144" font-family="{SERIF}" font-size="19" font-style="italic" fill="#e0b885">Observability, databases and build tooling</text>'
         f'<text x="472" y="172" font-family="{MONO}" font-size="10.5" fill="#8a8178">JABALPUR, INDIA · GSOC 2026 AT INCF / EBRAINS</text>'

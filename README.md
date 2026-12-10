@@ -21,4 +21,6 @@ I work on observability, databases and build tooling. In GSoC 2026 at INCF / EBR
 
 <sub>Click an org to see its PRs on GitHub. There is also an <a href="https://dcchoudhury15.github.io/DCchoudhury15/">interactive version</a> where every dot is a link.</sub>
 
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=DCchoudhury15&amp;label=Profile%20views&amp;color=cfa24a&amp;style=flat">
+
 <!-- Cards in assets/ are made by scripts/build.py and refreshed daily by .github/workflows/refresh.yml -->

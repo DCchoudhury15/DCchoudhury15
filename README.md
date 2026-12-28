@@ -17,6 +17,7 @@ I work on observability, databases and build tooling. In GSoC 2026 at INCF / EBR
 <a href="https://github.com/probabl-ai/skore/pulls?q=is%3Apr+is%3Amerged+author%3ADCchoudhury15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/upstream/probabl-ai-dark.svg"><img alt="probabl-ai: 1 merged PRs" src="assets/upstream/probabl-ai-light.svg" width="100%"></picture></a>
 <a href="https://github.com/Kuadrant/mcp-gateway/pulls?q=is%3Apr+is%3Amerged+author%3ADCchoudhury15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/upstream/Kuadrant-dark.svg"><img alt="Kuadrant: 1 merged PRs" src="assets/upstream/Kuadrant-light.svg" width="100%"></picture></a>
 <a href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+is%3Amerged+author%3ADCchoudhury15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/upstream/pipe-cd-dark.svg"><img alt="pipe-cd: 1 merged PRs" src="assets/upstream/pipe-cd-light.svg" width="100%"></picture></a>
+<a href="https://github.com/meshery/meshkit/pulls?q=is%3Apr+is%3Amerged+author%3ADCchoudhury15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/upstream/meshery-dark.svg"><img alt="meshery: 1 merged PRs" src="assets/upstream/meshery-light.svg" width="100%"></picture></a>
 <!-- timeline:end -->
 
 <sub>Click an org to see its PRs on GitHub. There is also an <a href="https://dcchoudhury15.github.io/DCchoudhury15/">interactive version</a> where every dot is a link.</sub>
